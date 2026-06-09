@@ -50,7 +50,8 @@ wss.on('connection', ws => {
       case 'BUY_ITEM':
       case 'REVIVE':
       case 'CHEAT_MOVE':
-      case 'PROMOTION_CHOSEN': {
+      case 'PROMOTION_CHOSEN':
+      case 'REMATCH': {
         const room = rooms.get(roomCode);
         if (!room || !myColor) return;
         const opponent = room[myColor === 'White' ? 'Black' : 'White'];
